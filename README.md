@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="images/banner-light.webp">
-  <img src="images/banner-dark.webp" width="100%" alt="Rickey Cornett. Cloud network engineer and Navy veteran. I build tools for networks.">
+  <img src="images/banner-dark.webp" width="100%" alt="Rickey Cornett. Cloud network engineer and Navy veteran. I build things for networks, people, and fun.">
 </picture>
 
 <p align="center">
