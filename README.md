@@ -9,7 +9,7 @@
   <a href="https://budgetark.app"><img src="images/button-budgetark.webp" height="40" alt="budgetark.app"></a>
 </p>
 
-<h2><img src="images/heading-route.webp" height="42" alt="The route"></h2>
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="images/heading-route-light.webp"><img src="images/heading-route-dark.webp" height="34" alt="The route"></picture></h2>
 
 <img src="images/mark-trophy.svg" width="16" alt="Done:"> &nbsp;**Navy veteran**
 
@@ -21,7 +21,7 @@
 
 <img src="images/mark-next.svg" width="16" alt="Next:"> &nbsp;**Next hop:** a role as a DevOps engineer, software engineer or network automation engineer
 
-<h2><img src="images/heading-projects.webp" height="42" alt="What I'm building"></h2>
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="images/heading-projects-light.webp"><img src="images/heading-projects-dark.webp" height="34" alt="What I'm building"></picture></h2>
 
 <table>
   <tr>
@@ -93,7 +93,7 @@
   </tr>
 </table>
 
-<h2><img src="images/heading-also.webp" height="42" alt="Also built"></h2>
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="images/heading-also-light.webp"><img src="images/heading-also-dark.webp" height="34" alt="Also built"></picture></h2>
 
 - **[Horde Survival](https://rickeynet.github.io/horde-survival-support/support.html):** a mobile arcade game where you hold a bridge against waves of zombies, built with React Native and Skia. The code is private.
 - **[Oh My Posh setup script](https://github.com/RickeyNet/ohmyposh):** a PowerShell script that sets up Oh My Posh on Windows, with a custom theme and a Nerd Font.
@@ -101,7 +101,7 @@
 - **[CiscoConfigDocs](https://github.com/RickeyNet/CiscoConfigDocs):** reference documentation for setting up Cisco devices.
 - **[MD5-HashChecker](https://github.com/RickeyNet/MD5-HashChecker):** a PowerShell script that lists the MD5 hash of every file in a folder.
 
-<h2><img src="images/heading-skills.webp" height="42" alt="What I work with"></h2>
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="images/heading-skills-light.webp"><img src="images/heading-skills-dark.webp" height="34" alt="What I work with"></picture></h2>
 
 | | |
 |---|---|
